@@ -50,7 +50,7 @@ Replace the `{...}` placeholders in the text (for example `{USER_NAME}`) with th
 
 See §9 of the specification for details. An LLM without a file system or tools can only reproduce up to Level 1. That is a limitation of the specification, not an omission.
 
-## What this specification can and cannot reproduce
+## What this specification can reproduce
 
 **Can be reproduced**
 
@@ -60,13 +60,6 @@ See §9 of the specification for details. An LLM without a file system or tools 
 - How to find skills (the decision tree), how to write them, and the audit-and-approval gate for importing external skills
 - Adjudication rules for when several AIs' records conflict, and the active-learning loop for when work gets stuck
 
-**Cannot be reproduced (not included in the text)**
-
-- The original user's actual memory contents, personal settings, and relationship data
-- Connected accounts and credentials
-- A persona configuration — the text specifies mechanics; define tone and persona separately at the destination
-
 ## Notes
 
 - The text is a snapshot of the environment as of 2026-12-20. Read counts such as the number of skills as figures from that point in time.
-- The text contains no personal information (real names, contact details, account IDs, credentials, etc.). When adapting it to your own environment, do not write credentials into files in plain text either.
